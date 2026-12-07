@@ -58,7 +58,7 @@ export default function Dashboard() {
     : null
 
   return (
-    <div className="min-h-screen bg-[#F8F9FA] flex font-sans">
+    <div className="min-h-screen bg-[#F8F9FA] flex font-sans overflow-x-hidden">
       
       <Sidebar 
         isOpen={isSidebarOpen} 
@@ -67,14 +67,13 @@ export default function Dashboard() {
         userEmail={userEmail} 
       />
 
-      <div className={`flex-1 ${isSidebarOpen ? 'md:ml-64' : 'md:ml-20'} flex flex-col min-h-screen transition-all duration-300`}>
+      <div className={`flex-1 ${isSidebarOpen ? 'md:ml-64' : 'md:ml-20'} flex flex-col min-h-screen transition-all duration-300 w-full`}>
         
         <Navbar searchQuery={searchQuery} setSearchQuery={setSearchQuery} />
 
-        {/* 🌟 Mobile Friendly Padding */}
         <main className="flex-1 px-4 py-6 md:p-10 max-w-7xl mx-auto w-full">
           
-          {/* 🌟 Welcome Banner - Mobile Responsive */}
+          {/* 🌟 Welcome Banner - Mobile Friendly */}
           <div className="bg-[#1A1C20] rounded-3xl p-6 md:p-8 mb-8 md:mb-10 text-white relative overflow-hidden shadow-xl">
             <div className="absolute top-0 right-0 w-48 md:w-64 h-48 md:h-64 bg-[#10B981] rounded-full mix-blend-screen filter blur-[80px] opacity-20"></div>
             <div className="absolute bottom-0 left-10 w-32 md:w-40 h-32 md:h-40 bg-[#059669] rounded-full mix-blend-screen filter blur-[60px] opacity-20"></div>
@@ -193,7 +192,6 @@ export default function Dashboard() {
             </Link>
           </div>
 
-          {/* 🌟 Subjects Table/List - Mobile Responsive */}
           {filteredSubjects.length === 0 ? (
             <div className="bg-white rounded-2xl md:rounded-3xl shadow-sm border border-gray-200 p-8 md:p-16 text-center">
               <div className="bg-gray-50 w-16 md:w-24 h-16 md:h-24 rounded-full flex items-center justify-center mx-auto mb-4 md:mb-6">
