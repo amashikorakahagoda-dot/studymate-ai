@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 StudyMate AI - Smart Study Planner
 
-## Getting Started
+**StudyMate AI** is an AI-powered, full-stack web application designed to help students organize their studies efficiently. By leveraging the power of Artificial Intelligence, it generates personalized, day-by-day study schedules based on exam dates, available study hours, and specific weak areas.
 
-First, run the development server:
+## 🚀 Live Demo
+👉 **[View Live Application](https://studymate-ai-three-sandy.vercel.app)**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*   **🤖 AI-Powered Study Plans:** Automatically generates personalized study schedules using Google Gemini AI.
+*   **📊 Progress Tracking:** Visualizes study progress with interactive charts (Bar, Pie, and Line) using Recharts.
+*   **🔐 Secure Authentication:** User login and registration powered by Supabase Auth.
+*   **⏱️ Focus Mode:** Built-in Pomodoro timer (25 min) to help students maintain focus.
+*   **💬 AI Study Buddy:** An integrated 24/7 AI chatbot to answer study-related questions instantly.
+*   **📱 Fully Responsive:** Beautiful, modern UI (Emerald Green & Dark Slate theme) optimized for Desktop, Tablet, and Mobile.
+*   **📧 Contact Form:** Integrated with Formspree for direct email support.
+*   **📥 PDF Export:** Users can print or export their study plans as PDFs.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend
+*   **Framework:** Next.js 15 (App Router)
+*   **Language:** TypeScript
+*   **Styling:** Tailwind CSS
+*   **Icons:** Lucide React
+*   **Charts:** Recharts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Backend & Database
+*   **Database & Auth:** Supabase (PostgreSQL)
+*   **Security:** Row Level Security (RLS) policies to ensure data privacy.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### AI & External Services
+*   **AI Engine:** Google Gemini API (`gemini-3.5-flash-lite`)
+*   **Email Service:** Formspree
 
-## Deploy on Vercel
+### Deployment
+*   **Hosting:** Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Project Structure
+
+```text
+├── app/
+│   ├── api/                 # Backend API routes (Gemini AI, Chat)
+│   ├── components/          # Reusable UI components (Sidebar, Navbar, Table)
+│   ├── add-subject/         # Add new subject page
+│   ├── analytics/           # Data visualization page
+│   ├── dashboard/           # Main user dashboard
+│   ├── help/                # Help center with FAQ & Contact form
+│   ├── login/               # Authentication page
+│   ├── notifications/       # User notifications
+│   ├── settings/            # Profile & app settings
+│   └── subject/[id]/        # Detailed study plan & timer page
+├── lib/                     # Supabase client configuration
+├── .env.local               # Environment variables (Not pushed to Git)
+└── README.md
